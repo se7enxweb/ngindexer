@@ -1,6 +1,6 @@
 {
-    "name": "netgen/ngindexer",
-    "description": "Netgen indexer is an extension that allows storing of data from a certain set of content objects directly to Solr document of another content object.",
+    "name": "se7enxweb/ngindexer",
+    "description": "Stores data from a set of Exponential content objects in the Solr document of another object.",
     "type": "exponential-extension",
     "license": "GPL-2.0",
     "authors": [
